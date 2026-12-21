@@ -19,9 +19,9 @@ Bu repository, İşletim Sistemleri dersi kapsamında kullanılan haftalık ders
 | 6 | Süreç Eşzamanlaması | [PDF Sunumu](hafta-06/Hafta6_Surec_Senkronizasyonu_I_Kritik_Bolge_Mutex_ve_Semafor.pdf) |
 | 7 | Eşzamanlama Problemleri | [PDF Sunumu](hafta-07/Hafta7_Senkronizasyon_II_Klasik_Problemler_Monitorler_ve_Gercek_Sistemler.pdf) |
 | 8 | Kilitlenmeler Deadlocks | [PDF Sunumu](hafta-08/Hafta8_Kilitlenmeler_Deadlocks.pdf) |
-| 9 | Ana Bellek Yönetimi | Hazırlanıyor |
-| 10 | Sanal Bellek | Hazırlanıyor |
-| 11 | Giriş/Çıkış Sistemleri | Hazırlanıyor |
+| 9 | Ana Bellek Yönetimi | [PDF Sunumu](hafta-09/Hafta9_Ana_Bellek_Yonetimi_Adres_Uzayi_Sayfalama_ve_Bolutleme.pdf) |
+| 10 | Sanal Bellek | [PDF Sunumu](hafta-10/Hafta10_Sanal_Bellek_Sayfa_Degistirme_ve_Thrashings.pdf) |
+| 11 | Giriş/Çıkış Sistemleri | [PDF Sunumu](hafta-11/Hafta11_GC_Sistemleri_ve_Disk_Zamanlama.pdf) |
 | 12 | Dosya Sistemleri | Hazırlanıyor |
 | 13 | Koruma ve Güvenlik | Hazırlanıyor |
 | 14 | Genel Tekrar ve Değerlendirme | Hazırlanıyor |
