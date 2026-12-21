@@ -18,7 +18,7 @@ Bu repository, İşletim Sistemleri dersi kapsamında kullanılan haftalık ders
 | 5 | CPU Zamanlama | [PDF Sunumu](hafta-05/Hafta5_CPU_Zamanlama.pdf) |
 | 6 | Süreç Eşzamanlaması | [PDF Sunumu](hafta-06/Hafta6_Surec_Senkronizasyonu_I_Kritik_Bolge_Mutex_ve_Semafor.pdf) |
 | 7 | Eşzamanlama Problemleri | [PDF Sunumu](hafta-07/Hafta7_Senkronizasyon_II_Klasik_Problemler_Monitorler_ve_Gercek_Sistemler.pdf) |
-| 8 | Ara Sınav / Genel Tekrar | Hazırlanıyor |
+| 8 | Kilitlenmeler Deadlocks | [PDF Sunumu](hafta-08/Hafta8_Kilitlenmeler_Deadlocks.pdf) |
 | 9 | Ana Bellek Yönetimi | Hazırlanıyor |
 | 10 | Sanal Bellek | Hazırlanıyor |
 | 11 | Giriş/Çıkış Sistemleri | Hazırlanıyor |
